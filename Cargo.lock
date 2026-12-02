@@ -494,14 +494,15 @@ dependencies = [
  "pinocchio-system",
  "sha2 0.10.9",
  "solana-address 2.7.0",
+ "solana-compiler-builtins",
  "solana-instruction 3.5.1",
  "solana-msg 3.1.0",
  "solana-program-error 3.0.1",
  "solana-program-log",
  "solana-program-memory 3.1.0",
+ "solana-rent 4.4.0",
  "solana-sha256-hasher 3.1.0",
  "solana-system-interface 3.3.0",
- "solana-sysvar 4.2.0",
  "wincode",
 ]
 
@@ -6497,6 +6498,12 @@ dependencies = [
  "serde",
  "serde_derive",
 ]
+
+[[package]]
+name = "solana-compiler-builtins"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bf13f89e67fce1ee57bd4e03b49ef0deeaf57a19b9ba0f33c0180a3569b0385c"
 
 [[package]]
 name = "solana-compute-budget"
